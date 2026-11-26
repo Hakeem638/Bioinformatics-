@@ -1,0 +1,15 @@
+{
+  "course": "DCIT 411",
+  "data_kind": "synthetic teaching examples",
+  "input_file": "toy_sequences.fasta",
+  "input_sha256": "83c4a90e3137314465b98120d695a6fbe7e6e3a540b9ab7ffbe3e99706cac266",
+  "python_version": "3.12.10",
+  "gc_rule": "100*(G+C)/called_A_C_G_T; N excluded",
+  "record_ids": [
+    "toy_A",
+    "toy_B",
+    "toy_C"
+  ],
+  "limitations": "Only three synthetic 12-base records: the results demonstrate the method and carry no biological meaning; N is excluded from the GC denominator, not resolved.",
+  "date_run": "2026-11-20"
+}

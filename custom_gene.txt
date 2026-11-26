@@ -1,0 +1,2 @@
+>my_custom_gene Sample sequence created for class demo
+ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG
